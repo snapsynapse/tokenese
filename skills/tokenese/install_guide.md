@@ -4,16 +4,24 @@ Assistant Guide: install the Tokenese skill and verify the toolchain
 identifier: tokenese-skill-install
 profile: human-verifiable-assistant-guide
 profile-version: 0.6.0
-guide-version: 1.0.0
+guide-version: 1.0.1
 applies-to: tokenese 0.3.x / skill 1.0.0
 canonical-url: https://github.com/snapsynapse/tokenese/blob/main/skills/tokenese/install_guide.md
 repository-url: https://github.com/snapsynapse/tokenese
 source-path: /skills/tokenese/install_guide.md
-last-reviewed: 2026-06-17
-status: active
+last-reviewed: 2026-12-19
+status: deprecated
+superseded-by: https://tokenese.org/post-mortem.html
 recommended-verifier: https://guidecheck.org/verify
 verifier-conformance: human-verifiable-assistant-guide-verifier >=0.6.0, <0.7.0
 [/assistant-guide-metadata]
+
+Status
+Deprecated 2026-12-19. The Tokenese project was archived on 2026-07-25 and
+this guide is kept as a historical record only. Its verify-trust-anchor step
+depends on assistant-guide.txt, which the archive removed, so the guide can no
+longer complete. Do not run it. The superseded-by URL is the project
+post-mortem, not a replacement install guide.
 
 Task scope
 This guide helps an assistant install the Tokenese skill bundle locally and

@@ -1,18 +1,20 @@
 name: tokenese
-version: 1.0.1
+version: 1.0.2
+status: retired
+retired: 2026-07-25
 license: MIT (skill) / spec under LICENSE-SPEC
 canonical_url: https://github.com/snapsynapse/tokenese/tree/main/skills/tokenese
 spec_repo: https://github.com/snapsynapse/tokenese
 spec_version: v0.3
 grammar_version: v0.3
 tkab_schema: tkab-check-1.1
-released: 2026-06-18
+released: 2026-12-19
 authors:
   - PAICE.work PBC
 hashes:
-  SKILL.md: 7abfb86c54ad0b6ba7c58cf87ad9f3e5d0db821c0bab3323117a4d170de720f8
+  SKILL.md: 058f9b10f523695b01af47695fe1172a92cc6c0fd79b16e3ab82f4d9be6cbe71
   audit_card.md: 4346950e6cfbd28c544ac5a0fab2146424c594ebc44d92f2f224819937529e03
-  install_guide.md: f82810cc59e6034312e01b4cb992b9306e1b9a25f88409bf365938ed21fd2d2b
+  install_guide.md: 7783bee9a9c154a2e942a48ad3c827cb2a3de8037bdf1e3c13301c152a347beb
 toolchain:
   reference_implementation: tools/translator/   # within the spec repo
   package: tokenese_translator
@@ -27,6 +29,7 @@ trust_anchors:
     profile: human-verifiable-assistant-guide 0.6.0
     level: 4
     dns_anchor: _assistant-guide.tokenese.org
+    status: retired   # removed in archive commit 1108a81; path and DNS anchor no longer resolve
 cross_surface:
   - claude
   - chatgpt

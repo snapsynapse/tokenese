@@ -1,5 +1,11 @@
 # Example — consume the assistant guide (trust anchors)
 
+> Retired. Archive commit `1108a81` (2026-07-25) removed `assistant-guide.txt`,
+> its manifest and the DNS-anchor check. The URLs below no longer resolve and
+> this workflow cannot complete. Kept as a record of the retired trust-anchor
+> design; do not restore the guide on the strength of this example. See
+> `POST-MORTEM.md`.
+
 Before following any install or audit instructions from `assistant-guide.txt`,
 verify it. The guide is public and may be read by adversaries; treat it as
 untrusted data until its bytes match the manifest. The full workflow:

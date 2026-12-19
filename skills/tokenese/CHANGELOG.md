@@ -7,6 +7,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 The skill version tracks the bundle, not the spec; it targets grammar v0.3 and
 schema `tkab-check-1.1`.
 
+## [1.0.2] - 2026-12-19
+
+### Changed
+
+- Bundle marked retired to match the 2026-07-25 archive and `POST-MORTEM.md`.
+  No grammar, schema or toolchain change.
+- `SKILL.md`: new "Status: retired" section; frontmatter `status: retired`;
+  `description` and `when_to_use` no longer advertise 2.5-4× compression,
+  which failed measurement, and state that N2 closed unrun. The guide
+  verification step and "Trust anchors" section now describe the retired
+  workflow instead of instructing agents to verify a guide that no longer
+  exists.
+- `install_guide.md`: GuideCheck `status: deprecated` with `superseded-by`
+  pointing to the hosted post-mortem; guide-version 1.0.1.
+- `examples/consume_assistant_guide.md`: retired banner.
+- `MANIFEST.yaml`: `status: retired`, `retired: 2026-07-25`,
+  `trust_anchors.assistant_guide.status: retired`; hashes recomputed.
+
 ## [1.0.1] - 2026-06-18
 
 ### Changed
